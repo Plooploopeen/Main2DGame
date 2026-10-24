@@ -468,6 +468,7 @@ MonoBehaviour:
   chase: {fileID: 7692179852490459830}
   attack: {fileID: 4348860120125234483}
   vision: {fileID: 651062836248411528}
+  ThrowCooldownLimit: 2
 --- !u!114 &8948440778847135081
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -507,6 +508,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50da4863671b5754f8a734ef58e805b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasicRangeBehavior
+  axePrefab: {fileID: 2120081529861445590, guid: 1188b4f019b239d4fbe65726500a1a50, type: 3}
+  spawnPoint: {fileID: 8970195850340050762}
+  throwForceY: 12
 --- !u!114 &7692179852490459830
 MonoBehaviour:
   m_ObjectHideFlags: 0

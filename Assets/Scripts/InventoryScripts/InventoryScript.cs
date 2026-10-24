@@ -10,7 +10,7 @@ using UnityEngine.InputSystem.Utilities;
 using UnityEngine.Rendering;
 using UnityEngine.UI;
 
-public class InventoryScript : MonoBehaviour    
+public class InventoryScript : MonoBehaviour
 {
 
     public delegate void OnItemChanged();
@@ -35,7 +35,7 @@ public class InventoryScript : MonoBehaviour
     [SerializeField] GameObject inventoryPanel;
     [SerializeField] GameObject spellSlotPrefab;
     [SerializeField] GameObject[] spellSlots;
-    [SerializeField] SpriteRenderer slotSelector;
+    [SerializeField] RectTransform slotSelector;
     [SerializeField] int slotCount;
 
     private InputAction menuAction;
@@ -63,7 +63,7 @@ public class InventoryScript : MonoBehaviour
         inventorySlots = inventoryParent.GetComponentsInChildren<SpellSlotScript>();
         hotbarSlots = hotbarParent.GetComponentsInChildren<SpellSlotScript>();
 
-        if (instance  != null)
+        if (instance != null)
         {
             Debug.Log("More than one instance of inventory found!");
             return;
@@ -89,7 +89,7 @@ public class InventoryScript : MonoBehaviour
             isInInventory = true;
             isInHotbar = false;
         }
-        
+
         if (inventory.activeSelf && navigateAction.WasPressedThisFrame() && isInInventory)
         {
             moveInventorySlot();
@@ -138,7 +138,7 @@ public class InventoryScript : MonoBehaviour
 
     private void OnDisable()
     {
-        
+
     }
 
     IEnumerator ResetSelectorNextFrame()
@@ -158,7 +158,7 @@ public class InventoryScript : MonoBehaviour
         selectorIndex = newIndex;
     }
 
-    void changeHotbarSlot (int newSlot)
+    void changeHotbarSlot(int newSlot)
     {
         slotSelector.transform.position = hotbarSlots[newSlot].transform.position;
         selectorIndex = newSlot;
@@ -169,36 +169,36 @@ public class InventoryScript : MonoBehaviour
     {
         Vector2 DPadDirection = navigateAction.ReadValue<Vector2>();
 
-            if (DPadDirection.x > 0)
-            {
-                currentSlot = selectorIndex;
-                slotChangeAmount = 1;
-                changeSpellSlot(currentSlot, slotChangeAmount);
-            }
-            else if (DPadDirection.x < 0)
-            {
-                currentSlot = selectorIndex;
-                slotChangeAmount = -1;
-                changeSpellSlot(currentSlot, slotChangeAmount);
-            }
-            else if (DPadDirection.y > 0)
-            {
-                currentSlot = selectorIndex;
-                slotChangeAmount = -3;
-                changeSpellSlot(currentSlot, slotChangeAmount);
-            }
-            else if (DPadDirection.y < 0)
-            {
-                currentSlot = selectorIndex;
-                slotChangeAmount = 3;
-                changeSpellSlot(currentSlot, slotChangeAmount);
-            }
+        if (DPadDirection.x > 0)
+        {
+            currentSlot = selectorIndex;
+            slotChangeAmount = 1;
+            changeSpellSlot(currentSlot, slotChangeAmount);
+        }
+        else if (DPadDirection.x < 0)
+        {
+            currentSlot = selectorIndex;
+            slotChangeAmount = -1;
+            changeSpellSlot(currentSlot, slotChangeAmount);
+        }
+        else if (DPadDirection.y > 0)
+        {
+            currentSlot = selectorIndex;
+            slotChangeAmount = -3;
+            changeSpellSlot(currentSlot, slotChangeAmount);
+        }
+        else if (DPadDirection.y < 0)
+        {
+            currentSlot = selectorIndex;
+            slotChangeAmount = 3;
+            changeSpellSlot(currentSlot, slotChangeAmount);
+        }
     }
 
     void moveHotbarSlot()
     {
         Vector2 DPadDirection = navigateAction.ReadValue<Vector2>();
-        
+
         if (DPadDirection.x > 0)
         {
             changeHotbarSlot(1);
@@ -221,8 +221,8 @@ public class InventoryScript : MonoBehaviour
     {
         inventory.SetActive(!inventory.activeSelf);
 
-        if (inventory.activeSelf) 
-        { 
+        if (inventory.activeSelf)
+        {
             Time.timeScale = 0f;
 
             inputActions.FindActionMap("Gameplay").Disable();
@@ -230,7 +230,7 @@ public class InventoryScript : MonoBehaviour
 
             StartCoroutine(ResetSelectorNextFrame());
         }
-        else if (!inventory.activeSelf) 
+        else if (!inventory.activeSelf)
         {
             Time.timeScale = 1f;
 
@@ -275,14 +275,14 @@ public class InventoryScript : MonoBehaviour
         {
 
             replacedItem = hotbarSlots[selectorIndex].getItem();
-                
+
             // if slot is not null, replace it and put previous item back in intentory
             if (replacedItem != null)
             {
                 inventorySlots[selectedInventorySlotIndex].addItem(replacedItem);
 
                 int itemIndex = items.IndexOf(replacedItem);
-                
+
                 if (itemIndex >= 0)
                 {
                     items[itemIndex] = replacedItem;
@@ -322,7 +322,7 @@ public class InventoryScript : MonoBehaviour
             selectorIndex = selectedInventorySlotIndex;
         }
 
- 
+
     }
 
     //---------item manager------------//
@@ -336,10 +336,10 @@ public class InventoryScript : MonoBehaviour
 
         items.Add(spell);
 
-        if (onItemChangedCallback  != null)
+        if (onItemChangedCallback != null)
         {
             onItemChangedCallback.Invoke();
-        }   
+        }
 
         return true;
     }
@@ -367,7 +367,7 @@ public class InventoryScript : MonoBehaviour
                 items.Add(movedSpell);
 
                 hotbarSlots[selectorIndex].clearSlot();
-                
+
                 moveToInventory();
             }
         }

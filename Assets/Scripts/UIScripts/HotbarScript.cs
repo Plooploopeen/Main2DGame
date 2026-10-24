@@ -25,7 +25,7 @@ public class HotbarScript : MonoBehaviour
     [SerializeField] GameObject inventoryPanel;
     [SerializeField] GameObject spellSlotPrefab;
     [SerializeField] GameObject[] spellSlots;
-    public SpriteRenderer slotSelector;
+    public Image slotSelector;
     [SerializeField] int slotCount;
 
     private InputAction menuAction;
