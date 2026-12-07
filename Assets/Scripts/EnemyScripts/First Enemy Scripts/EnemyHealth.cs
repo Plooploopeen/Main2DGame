@@ -108,7 +108,7 @@ public class EnemyHealth : MonoBehaviour, IDamageable
         data.isKnockedBack = true;
         data.rb.linearVelocity = Vector2.zero;
         direction.y = 5f;
-        direction.Normalize();
+        direction.x = Mathf.Sign(direction.x);
         data.rb.linearVelocity = direction * knockbackForce;
 
         // Cap velocity so combos don't send enemy flying

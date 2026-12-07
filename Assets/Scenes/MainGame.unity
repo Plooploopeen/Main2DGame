@@ -2656,7 +2656,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &679979340
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2865,7 +2865,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4fea8d75c530d4469fdc2724ca27514, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StandStillBehavior
-  startFacingRight: 0
+  startFacingRight: 1
 --- !u!1 &704815035
 GameObject:
   m_ObjectHideFlags: 0
@@ -23607,6 +23607,67 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5787624660149443162, guid: c8fc00a6c1caad64783e7a396319b656, type: 3}
   m_PrefabInstance: {fileID: 1060707431}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1064901610
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8496902435244321338, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_Name
+      value: Shield Enemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 8948440778847135081, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: startFacingRight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 46.051903
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.6353126
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8970195850340050762, guid: 44256fa21013a074795c7ee6de767304, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 44256fa21013a074795c7ee6de767304, type: 3}
 --- !u!1 &1074942515
 GameObject:
   m_ObjectHideFlags: 0
@@ -23981,7 +24042,7 @@ MonoBehaviour:
   - {fileID: 856669519}
   - {fileID: 976802720}
   - {fileID: 158061218}
-  slotSelector: {fileID: 0}
+  slotSelector: {fileID: 679979341}
   slotCount: 5
 --- !u!1001 &1213167870
 PrefabInstance:
@@ -26928,6 +26989,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 694244791}
     - target: {fileID: 5769785478805488880, guid: 8ba996f003c51d24c93b4539b6e0c824, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5769785478805488880, guid: 8ba996f003c51d24c93b4539b6e0c824, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -29100,3 +29165,4 @@ SceneRoots:
   - {fileID: 428122435}
   - {fileID: 1650046061}
   - {fileID: 1057511768}
+  - {fileID: 1064901610}
