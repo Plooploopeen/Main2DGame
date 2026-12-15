@@ -2124,7 +2124,7 @@ MonoBehaviour:
   bottomRayShiftAmount: -0.78
   vaultRayLength: 0.5
   vaultUpSpeed: 3.4
-  vaultOverSpeed: 4
+  vaultOverSpeed: 4.6
   playerHeight: 1
   vaultOverDistance: 1.2
   isVaulting: 0
@@ -2504,7 +2504,7 @@ MonoBehaviour:
     DissipationMode: 2
     DissipationDistance: 100
     PropagationSpeed: 343
-  DefaultVelocity: {x: 0.4, y: 0.4, z: 0.4}
+  DefaultVelocity: {x: 0.1, y: 0.1, z: 0.1}
 --- !u!1 &620845908
 GameObject:
   m_ObjectHideFlags: 0
