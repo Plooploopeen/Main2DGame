@@ -17,6 +17,7 @@ public class PlayerHealthScript : MonoBehaviour, IDamageable
     [SerializeField] float flashLength;
     [SerializeField] float knockbackForce;
     [SerializeField] float knockbackLength;
+    public float incomingShakeForce = 1f;
 
     private SpriteRenderer spriteRenderer;
     private Rigidbody2D rb;
@@ -50,7 +51,7 @@ public class PlayerHealthScript : MonoBehaviour, IDamageable
 
         health -= damage;
 
-        GetComponent<CinemachineImpulseSource>().GenerateImpulse();
+        CameraShakeManager.instance.CameraShake(incomingShakeForce);
 
         if (!isFlashing) StartCoroutine(FlashRed());
 

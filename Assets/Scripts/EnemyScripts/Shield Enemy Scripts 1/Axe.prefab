@@ -185,6 +185,7 @@ MonoBehaviour:
   targetLayers:
     serializedVersion: 2
     m_Bits: 8
+  shakeForce: 0.7
 --- !u!114 &9137680916669210296
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -19,6 +19,7 @@ public class HitBox : MonoBehaviour
 
     [SerializeField] LayerMask targetLayers;
 
+    [SerializeField] float shakeForce = 1f;
     private Transform selfRoot;
     private float hitStopLength = 0;
 
@@ -63,6 +64,8 @@ public class HitBox : MonoBehaviour
         if (target != null)
         {
             StartCoroutine(HitStop());
+
+            if (target is PlayerHealthScript playerHealthScript) playerHealthScript.incomingShakeForce = shakeForce;
 
             if (transform.parent != null)
             {
