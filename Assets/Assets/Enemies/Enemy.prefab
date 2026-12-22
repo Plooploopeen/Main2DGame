@@ -199,7 +199,7 @@ GameObject:
   - component: {fileID: 2315450653378228879}
   - component: {fileID: 341298590141705178}
   - component: {fileID: 2606433787767536204}
-  - component: {fileID: 3717405070096842161}
+  - component: {fileID: 1744558989003582752}
   - component: {fileID: 2700944681790013465}
   - component: {fileID: 4071492607050140768}
   - component: {fileID: 3219762249800956657}
@@ -307,11 +307,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 852bed49dbb1d4c4dbc11afe750f7598, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  patrol: {fileID: 3717405070096842161}
+  patrol: {fileID: 1744558989003582752}
   chase: {fileID: 4071492607050140768}
   attack: {fileID: 2700944681790013465}
   vision: {fileID: 3219762249800956657}
---- !u!114 &3717405070096842161
+--- !u!114 &1744558989003582752
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -320,12 +320,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 7204941544634686352}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c896b7429e01bea4ea02e6a262b0a020, type: 3}
+  m_Script: {fileID: 11500000, guid: a4fea8d75c530d4469fdc2724ca27514, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
-  speed: 2.83
-  moveTimerLimit: 1
-  waitTimerLimit: 2
+  m_EditorClassIdentifier: Assembly-CSharp::StandStillBehavior
+  startFacingRight: 0
 --- !u!114 &2700944681790013465
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -474,3 +472,4 @@ MonoBehaviour:
   targetLayers:
     serializedVersion: 2
     m_Bits: 8
+  shakeForce: 1

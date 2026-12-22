@@ -148,9 +148,14 @@ public class PlayerScript : MonoBehaviour
 
     void Update()
     {       
-        if (dialogueUI.isOpen || isVaulting) return;
+        if (dialogueUI.isOpen)
+        {
+            moveDirection = Vector2.zero;
+            updateAnimations();
+            return;
+        }
 
-
+        if (isVaulting) return;
 
         moveDirection = moveAction.ReadValue<Vector2>();
         horizontal = moveDirection.x;

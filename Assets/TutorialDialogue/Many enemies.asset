@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5afb05583109a18428e10c60d7884fdc, type: 3}
+  m_Name: Many enemies
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
+  dialogue:
+  - sentence: "Honestly I didn't think you'd get this far.\nThe only enemy I had
+      actually set up before this \nwas the one in the bush."
+    speakerName: Keebles
+  - sentence: "I just thought it was funny. \nGuess I'll spawn in a few more enemies."
+    speakerName: Keebles
+  - sentence: 'Bloop
+
+
+      Hmm. Maybe more.'
+    speakerName: Keebles
+  - sentence: Bloop!
+    speakerName: Keebles
+  - sentence: Bleep!
+    speakerName: Keebles
+  - sentence: Blop!
+    speakerName: Keebles
+  - sentence: Blibdoploop!
+    speakerName: Keebles
+  - sentence: Plap!
+    speakerName: Keebles
+  - sentence: AAAAND
+    speakerName: Keebles
+  - sentence: BOOM
+    speakerName: Keebles
+  - sentence: 'There. Is that good? '
+    speakerName: Keebles
+  - sentence: 'Actually I have a more fun idea.
+
+      I set it up ahead.'
+    speakerName: Keebles
+  - sentence: 'Just needed to get rid of these guys for ya.
+
+      Don''t want you
+      dying before seeing my awesome idea!'
+    speakerName: Keebles
+  responses: []

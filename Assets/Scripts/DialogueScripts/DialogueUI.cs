@@ -37,6 +37,8 @@ public class DialogueUI : MonoBehaviour
 
     public void ShowDialogue(DialogueObject dialogueObject)
     {
+        Debug.Log("ShowDialogue called");
+
         isOpen = true;
         dialogueBox.SetActive(true);
 
@@ -71,6 +73,8 @@ public class DialogueUI : MonoBehaviour
 
             yield return null;
             yield return new WaitUntil(() => acceptAction.WasPressedThisFrame());
+
+            Debug.Log("advanced past line " + i + " | events: " + (currentDialogueLineEvents == null ? "NULL" : currentDialogueLineEvents.Length.ToString()));
 
             if (currentDialogueLineEvents != null && i < currentDialogueLineEvents.Length)
             {

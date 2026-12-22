@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5afb05583109a18428e10c60d7884fdc, type: 3}
+  m_Name: Death Barrier
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
+  dialogue:
+  - sentence: 'You better have sprinted in that previous area.
+
+      It was the
+      perfect opportunity and you won''t be
+
+      getting it again...'
+    speakerName: Keebles
+  - sentence: "So. Now you will fight your first enemy! \n"
+    speakerName: Keebles
+  - sentence: 'Go!
+
+'
+    speakerName: Keebles
+  - sentence: ...
+    speakerName: Keebles
+  - sentence: ...
+    speakerName: Keebles
+  - sentence: 'Oh yeah. There''s no enemy.
+
+      How do I do it again?
+
+      I
+      don''t remember.'
+    speakerName: Keebles
+  - sentence: 'Hmmm. Let me see.
+
+      Was it this? No.
+
+      Dang, I always forget
+      how to spawn enemies!'
+    speakerName: Keebles
+  - sentence: Oh yeah, I remember!
+    speakerName: Keebles
+  - sentence: 'Poof!
+
+'
+    speakerName: Keebles
+  - sentence: Okay good luck
+    speakerName: Keebles
+  - sentence: 
+    speakerName: Keebles
+  - sentence: 
+    speakerName: Keebles
+  - sentence: 
+    speakerName: Keebles
+  - sentence: "\n\n                                                                  
+      Y is attack BTW."
+    speakerName: Keebles
+  responses: []
