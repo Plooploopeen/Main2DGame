@@ -1224,6 +1224,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   prefab: {fileID: 7204941544634686352, guid: 8ba996f003c51d24c93b4539b6e0c824, type: 3}
+  spacing: 0
 --- !u!4 &163270933
 Transform:
   m_ObjectHideFlags: 0
@@ -3003,7 +3004,7 @@ Transform:
   m_GameObject: {fileID: 616317153}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2, y: 0.09, z: 0}
+  m_LocalPosition: {x: 105.1, y: 17.8, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -3483,6 +3484,52 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &649044735
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 649044737}
+  - component: {fileID: 649044736}
+  m_Layer: 0
+  m_Name: Spawn Enemies
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &649044736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649044735}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf6eb8de99b992409ccc95699303e5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  prefab: {fileID: 7204941544634686352, guid: 8ba996f003c51d24c93b4539b6e0c824, type: 3}
+  spacing: 1.5
+--- !u!4 &649044737
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649044735}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 134.07, y: 13.97, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &660618320 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9136229560443524793, guid: c8fc00a6c1caad64783e7a396319b656, type: 3}
@@ -25592,7 +25639,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   dialogueEvents: {fileID: 0}
-  dialogue: {fileID: 11400000, guid: bcd817dfc3c393347b0f84f08085993d, type: 2}
+  dialogue: {fileID: 11400000, guid: efa6f3831cdf38141ad854c4923349af, type: 2}
   triggeredBy:
     serializedVersion: 2
     m_Bits: 8
@@ -35632,6 +35679,7 @@ GameObject:
   - component: {fileID: 1269485692}
   - component: {fileID: 1269485694}
   - component: {fileID: 1269485693}
+  - component: {fileID: 1269485695}
   m_Layer: 0
   m_Name: DialogueZone (3)
   m_TagString: Untagged
@@ -35648,7 +35696,7 @@ Transform:
   m_GameObject: {fileID: 1269485691}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 143, y: 21, z: 0}
+  m_LocalPosition: {x: 146.67, y: 20.09, z: 0}
   m_LocalScale: {x: 7.8667, y: 12.109288, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -35666,8 +35714,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 925e172bb5e1ab0408017706b789c7ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  dialogueEvents: {fileID: 0}
-  dialogue: {fileID: 11400000, guid: bcd817dfc3c393347b0f84f08085993d, type: 2}
+  dialogueEvents: {fileID: 1269485695}
+  dialogue: {fileID: 11400000, guid: d8bfabfd2fc3da844ad92ba2d217aa34, type: 2}
   triggeredBy:
     serializedVersion: 2
     m_Bits: 8
@@ -35718,6 +35766,158 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.45536226, y: 1.2877734}
   m_EdgeRadius: 0
+--- !u!114 &1269485695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269485691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d3f19ae93119e748aaacb952c8e9f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueResponseEvents
+  dialogueObject: {fileID: 11400000, guid: d8bfabfd2fc3da844ad92ba2d217aa34, type: 2}
+  events: []
+  dialogueLineEvents:
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: Spawn
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: Spawn
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: Spawn
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: Spawn
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: Spawn
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: Spawn
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 649044736}
+          m_TargetAssemblyTypeName: SpawnPoint, Assembly-CSharp
+          m_MethodName: SpawnGroup
+          m_Mode: 3
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 10
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogueText: 
+    onDialogueLine:
+      m_PersistentCalls:
+        m_Calls: []
+  branches: []
 --- !u!1001 &1299049834
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39006,7 +39206,7 @@ Transform:
   m_GameObject: {fileID: 1590443763}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.20000315, y: 0.09000015, z: -10}
+  m_LocalPosition: {x: 105.1, y: 17.8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -39745,7 +39945,7 @@ Transform:
   m_GameObject: {fileID: 1736775237}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.20000315, y: 0.09000015, z: -10}
+  m_LocalPosition: {x: 105.1, y: 17.8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -41325,4 +41525,5 @@ SceneRoots:
   - {fileID: 1736775241}
   - {fileID: 1590443767}
   - {fileID: 163270933}
+  - {fileID: 649044737}
   - {fileID: 794336575}
